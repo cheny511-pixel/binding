@@ -1,6 +1,6 @@
 {
 	"chat.agent.enabled": false,
-	"chat.mcp.access":"none",
+	"chat.mcp.access": "none",
 	"chat.sessionSync.enabled": true,
 	"chat.tools.urls.autoApprove": {
 		"https://developer.mozilla.org": true,
@@ -28,4 +28,5 @@
 	},
 	"github.copilot.nextEditSuggestions.enabled": false,
 	"workbench.colorTheme": "GitHub Dark Default",
+	"editor.formatOnSave": false,
 }
