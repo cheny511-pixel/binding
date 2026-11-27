@@ -4,13 +4,11 @@
 	--font-pquote: "Inter", sans-serif;
 	--font-p: "Inter", sans-serif;
 
-	--font-size-lg: 2rem;
-
-	--text-link-size:calc(var(--font-size-lg)*0.4);
-	--text-body-size: calc(var(--font-size-lg)*0.5);
-	--text-emphasis-size:calc(var(--font-size-lg)*0.6);
-	--text-blockquote:calc(var(--font-size-lg)*0.8);
-	--text-display-size: calc(var(--font-size-lg)*1.3);
+	--text-link-size:calc(var(--text-body-size)*0.8);
+	--text-body-size: 1rem;
+	--text-emphasis-size:calc(var(--text-body-size)*1.2);
+	--text-blockquote:calc(var(--text-body-size)*1.6);
+	--text-display-size: calc(var(--text-body-size)*2.6);
 
 
 	--color-bg-page: #E9FB70;
@@ -20,6 +18,8 @@
 	--inline-end-space:clamp(1rem, 5vw,10rem);
 	--inline-start-space:0.5rem;
 	--link-margin:0.1rem;
+
+	--space-large: 2rem;
 
 	--border-line:0.15rem;
 }
@@ -50,10 +50,10 @@ h1{
 	font-family: var(--font-h1);
 	font-size:calc(var(--text-display-size)*1.2);
 
-	& .title-highlight{
+	& .title-highlight {
 		font-family:"IM Fell Great Primer", serif;
-		font-size:calc(--text-display-size);
-		margin-block-start:1.2rem;
+		font-size:var(--text-display-size);
+		margin-block-start:calc(var(--space-large)*0.6);
 		padding-block:1rem;
 		color:var(--color-bg-article);
 		background-color: var(--color-text);
@@ -61,9 +61,17 @@ h1{
 		display:block;
 		text-align:center;
 
+		& .main-point::before,
+		& .main-point::after {
+			content: "✦";
+			color:var(--color-bg-article);
+			font-size:var(--text-body-size);
+			vertical-align: middle;
+			}
+		}
+
 		outline: 0.12rem solid white;
   		outline-offset: -0.6rem;
-
 	}
 
 	letter-spacing: 0.05em;
@@ -73,16 +81,14 @@ h1{
 	margin-inline-start: var(--inline-start-space);
 	margin-inline-end: var(--inline-end-space);
 
-	margin-block-start: calc(var(--font-size-lg)*3) ;
-	margin-block-end: var(--font-size-lg) ;
+	margin-block-start: calc(var(--space-large)*3) ;
+	margin-block-end: var(--space-large) ;
 	background-color: white;
 
 
 	display: flex;
 	justify-content: flex-start;
 	flex-direction: column;
-
-	}
 }
 
 .dek{
@@ -109,7 +115,7 @@ p{
 	font-family: var(--font-quote);
 	line-height: 1.1;
 
-	margin-block:var(--font-size-lg);
+	margin-block:var(--space-large);
 
 	color:rgb(55, 55, 55);
 }
@@ -159,7 +165,7 @@ article {
 	display: flex;
 	flex-direction:column;
 	gap:3rem;
-	line-height: calc(var(--font-size-lg)*0.8);
+	line-height: 1.8;
 
 	margin-inline-start:var(--inline-start-space);
 	margin-inline-end:var(--inline-end-space);
@@ -171,7 +177,7 @@ article {
 }
 
 #original {
-	margin-block-end: var(--font-size-lg);
+	margin-block-end: var(--space-large);
 }
 
 a {
@@ -202,12 +208,11 @@ p a{
 }
 
 footer{
-	margin-block-start: var(--font-size-lg);
+	margin-block: var(--space-large);
 
 	display: grid;
 	justify-content: flex-start;
 	text-align: start;
-	margin-block-end: 2rem;
 	gap: 1rem;
 
 	margin-inline-start:var(--inline-start-space);
@@ -227,7 +232,7 @@ footer{
 
 		& a{
 			border: var(--border-line) solid var(--color-text);
-			margin-inline-end:2rem;
+			margin-inline-end:var(--space-large);
 		}
 	}
 
