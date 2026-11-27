@@ -48,16 +48,27 @@ body{
 
 h1{
 	font-family: var(--font-h1);
-	font-size:var(--text-display-size);
+	font-size:calc(var(--text-display-size)*1.2);
+
+	& .title-highlight{
+		font-family:"IM Fell Great Primer", serif;
+		font-size:calc(--text-display-size);
+		margin-block-start:1.2rem;
+		padding-block:1rem;
+		color:var(--color-bg-article);
+		background-color: var(--color-text);
+
+		display:block;
+		text-align:center;
+
+		outline: 0.12rem solid white;
+  		outline-offset: -0.6rem;
+
+	}
 
 	letter-spacing: 0.05em;
 
 	line-height:1;
-
-	display: flex;
-	justify-content: flex-start;
-	align-items: start;
-	text-align: start;
 
 	margin-inline-start: var(--inline-start-space);
 	margin-inline-end: var(--inline-end-space);
@@ -65,6 +76,13 @@ h1{
 	margin-block-start: calc(var(--font-size-lg)*3) ;
 	margin-block-end: var(--font-size-lg) ;
 	background-color: white;
+
+
+	display: flex;
+	justify-content: flex-start;
+	flex-direction: column;
+
+	}
 }
 
 .dek{
@@ -83,7 +101,7 @@ p, nav, dl{
 }
 
 p{
-	line-height: 1.5;
+	line-height: 1.8;
 	font-size: var(--text-body-size);
 }
 
