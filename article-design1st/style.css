@@ -16,6 +16,10 @@
 	--color-bg-page: #E9FB70;
 	--color-text:black;
 	--color-bg-article:white;
+
+	--inline-end-space:clamp(1rem, 5vw,10rem);
+	--inline-start-space:0.5rem;
+	--link-margin:0.1rem;
 }
 
 body{
@@ -25,7 +29,7 @@ body{
 .op-ed,
 #binding{
 	position: absolute;
-	inset-block-start: clamp(0.3rem, 2vh, 3rem);
+	inset-block-start: 2vh;
 
 	font-weight: 600;
 	font-size: var(--text-body-size);
@@ -36,7 +40,7 @@ body{
 }
 
 .op-ed{
-	inset-inline-end: clamp(1rem, 5vw,10rem);
+	inset-inline-end: var(--inline-end-space);
 	/* margin-inline-end:clamp(1rem, 5vw, 10rem);*/
 }
 
@@ -53,8 +57,8 @@ h1{
 	align-items: start;
 	text-align: start;
 
-	margin-inline-start: 0.5rem;
-	margin-inline-end: clamp(1rem, 5vw,10rem);
+	margin-inline-start: var(--inline-start-space);
+	margin-inline-end: var(--inline-end-space);
 
 	margin-block-start: calc(var(--font-size-lg)*3) ;
 	margin-block-end: var(--font-size-lg) ;
@@ -67,8 +71,8 @@ h1{
 	text-align: start;
 	min-height:10vh;
 
-	margin-inline-start:clamp(0.2rem, 1vh,3rem);
-	margin-inline-end:clamp(1rem, 5vh,10rem);
+	margin-inline-start:var(--inline-start-space);
+	margin-inline-end:var(--inline-end-space);
 }
 
 p, nav, dl{
@@ -110,8 +114,8 @@ dl{
 	grid-template-columns:max-content 0.2fr max-content;
 	column-gap: 1rem;
 
-	margin-inline-start:clamp(0.2rem, 1vw,3rem);
-	margin-inline-end:clamp(1rem, 5vw,10rem);
+	margin-inline-start:var(--inline-start-space);
+	margin-inline-end:var(--inline-end-space);
 
 	margin-block:1rem;
 
@@ -137,10 +141,10 @@ article {
 	gap:1rem;
 	line-height: calc(var(--font-size-lg)*0.8);
 
-	margin-inline-start:0.5rem;
-	margin-inline-end:clamp(1rem, 5vw,10rem);
+	margin-inline-start:var(--inline-start-space);
+	margin-inline-end:var(--inline-end-space);
 
-	background-color: white;
+	background-color: var(--color-bg-article);
 }
 
 #original {
@@ -154,8 +158,8 @@ a {
 	text-decoration: none;
 
 	display: inline-block;
-	margin-block:0.1rem;
-	margin-inline:0.1rem;
+	margin-block:var(--link-margin);
+	margin-inline:var(--link-margin);
 
 	line-height: 1;
 
@@ -176,29 +180,31 @@ p a{
 
 footer{
 	margin-block-start: var(--font-size-lg);
+
 	display: grid;
 	justify-content: flex-start;
 	text-align: start;
 	margin-block-end: 2rem;
 	gap: 1rem;
 
-	margin-inline-start:0.5rem;
-	margin-inline-end:clamp(1rem, 3vh,10rem);
+	margin-inline-start:var(--inline-start-space);
 
 	line-height:2;
 
 	font-size: var(--text-body-size);
 	font-weight: 800;
 
+	margin-inline-end:var(--inline-end-space);
+
 	& p{
 		line-height:3;
 
-		background-color: white;
+		background-color:var(--color-bg-article);
 		color:var(--color-text);
 
 		& a{
 			border: 2px solid var(--color-text);
-			margin-inline-end:clamp(1rem, 3vh,10rem);
+			margin-inline-end:2rem;
 		}
 	}
 
