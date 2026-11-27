@@ -68,10 +68,9 @@ h1{
 			font-size:var(--text-body-size);
 			vertical-align: middle;
 			}
-		}
 
 		outline: 0.12rem solid white;
-  		outline-offset: -0.6rem;
+		outline-offset: -0.6rem;
 	}
 
 	letter-spacing: 0.05em;
