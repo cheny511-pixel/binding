@@ -147,6 +147,9 @@ article {
 	margin-inline-end:var(--inline-end-space);
 
 	background-color: var(--color-bg-article);
+
+	hyphens:auto;
+
 }
 
 #original {
