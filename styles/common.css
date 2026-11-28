@@ -242,6 +242,10 @@ footer{
 
 	margin-inline-end:var(--inline-end-space);
 
+	& li{
+		font-size: var(--text-body-size);
+	}
+
 	& p{
 		display:block;
 		text-align:center;
@@ -259,5 +263,9 @@ footer{
 			line-height:1.2;
 		}
 	}
-
 }
+
+.home_page_list li {
+		font-size: var(--text-body-size);
+		margin-inline-start:var(--inline-start-space);
+	}
