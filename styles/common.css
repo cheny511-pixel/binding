@@ -211,7 +211,7 @@ footer{
 	margin-block: var(--space-large);
 
 	display: grid;
-	justify-content: flex-start;
+	justify-content: stretch;
 	text-align: start;
 	gap: 1rem;
 
@@ -225,6 +225,9 @@ footer{
 	margin-inline-end:var(--inline-end-space);
 
 	& p{
+		display:block;
+		text-align:center;
+
 		line-height:3;
 
 		background-color:var(--color-bg-article);
