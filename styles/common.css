@@ -28,6 +28,24 @@ body{
 	background-color: var(--color-bg-page);
 }
 
+/*
+html {
+    outline: 2px solid red;
+}
+
+body {
+    outline: 2px solid blue;
+}
+
+main {
+    outline: 2px solid purple;
+}
+
+article {
+    outline: 2px solid orange;
+}
+*/
+
 .op-ed,
 #binding{
 	position: absolute;
@@ -235,7 +253,10 @@ footer{
 
 		& a{
 			border: var(--border-line) solid var(--color-text);
-			margin-inline-end:var(--space-large);
+
+			margin-inline: calc(var(--space-large)*0.5);
+
+			line-height:1.2;
 		}
 	}
 

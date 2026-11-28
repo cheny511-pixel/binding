@@ -1,4 +1,4 @@
-	& .title-highlight {
+h1 .title-highlight {
 		font-family:"IM Fell Great Primer", serif;
 		font-size:var(--text-display-size);
 		margin-block-start:calc(var(--space-large)*0.6);
