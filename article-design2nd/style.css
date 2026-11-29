@@ -1,0 +1,5 @@
+h2 {
+	font-family: var(--font-quote);
+	font-size: var(--text-emphasis-size);
+	font-weight: 800;
+}
