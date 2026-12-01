@@ -53,6 +53,9 @@ article {
 
 	font-weight: 600;
 	font-size: var(--text-body-size);
+
+	display: flex;
+	flex-direction: row;
 }
 
 #binding{
@@ -75,8 +78,9 @@ h1{
 	margin-inline-start: var(--inline-start-space);
 	margin-inline-end: var(--inline-end-space);
 
-	margin-block-start: calc(var(--space-large)*3) ;
+	margin-block-start: calc(var(--space-large)*4) ;
 	margin-block-end: var(--space-large) ;
+
 	background-color: white;
 
 
