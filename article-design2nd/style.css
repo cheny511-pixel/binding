@@ -73,4 +73,12 @@ h2 {
 	}
 }
 
+main{
+	@media (width>1000px){
+		margin-block-start: calc(var(--space-large)*(-25));
+		position: relative;
+		z-index: 1;
+	}
+}
+
 
