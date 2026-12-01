@@ -47,7 +47,7 @@ header {
 
 main{
 	grid-area: main;
-	margin-block-start: var(--space-large);
+	margin-block-start: calc(var(--space-large)*2);
 }
 
 #share_link {
@@ -59,10 +59,12 @@ main{
 			}
 		}
 	}
-}
 
 footer{
 	grid-area: footer;
+	@media (width > 1000px) {
+		margin-inline-end: calc(var(--inline-start-space) * 6);
+	}
 }
 
 p{
@@ -121,6 +123,7 @@ h1 .title-highlight {
 				height:auto;
 			}
 		}
+	}
 
 .dek {
 	min-height:0;
