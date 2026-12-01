@@ -19,3 +19,22 @@ h2 {
 .dek{
 	min-height:0;
 }
+
+h1 {
+	@media (width>1000px){
+		font-size: calc(var(--text-display-size)*2);
+	}
+}
+
+.dek {
+	@media (width>1000px){
+		font-size: calc(var(--text-emphasis-size)*2);
+
+		max-inline-size: 50%;
+		text-wrap: balance;
+
+		border-inline-start: var(--space-large) solid var(--color-bg-article);
+	}
+}
+
+
