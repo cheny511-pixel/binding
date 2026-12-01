@@ -28,6 +28,13 @@ body{
 
 header {
 	grid-area: header;
+
+	@media (width>1000px) {
+		& h1 {
+			margin-inline-end:0;
+			font-size: calc(var(--text-display-size) * 2);
+		}
+	}
 }
 
 main{
@@ -39,6 +46,11 @@ footer{
 	grid-area: footer;
 }
 
+p{
+	@media (width>1000px) {
+		font-size: calc(var(--text-body-size)*1.2);
+	}
+}
 
 
 h1 .title-highlight {
@@ -66,7 +78,9 @@ h1 .title-highlight {
 
 	.hero-image {
 		width: 100%;
-		aspect-ratio: 3 / 2;overflow: hidden;
+		aspect-ratio: 3 / 2;
+		overflow: hidden;
+		margin-inline-start:var(--inline-start-space);
 
 			& img {
 				width: 100%;
@@ -74,6 +88,16 @@ h1 .title-highlight {
 				object-fit: cover;
 				filter: hue-rotate(90deg);
 			}
+
+		@media(width>1000px) {
+			aspect-ratio: auto;
+			margin-inline-end: 0;
+			width: calc(100% - var(--inline-start-space));
+
+			& img {
+				height:auto;
+			}
+		}
 }
 
 .dek{

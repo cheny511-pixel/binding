@@ -68,30 +68,6 @@ h1{
 	font-family: var(--font-h1);
 	font-size:calc(var(--text-display-size)*1.2);
 
-	/*
-	& .title-highlight {
-		font-family:"IM Fell Great Primer", serif;
-		font-size:var(--text-display-size);
-		margin-block-start:calc(var(--space-large)*0.6);
-		padding-block:1rem;
-		color:var(--color-bg-article);
-		background-color: var(--color-text);
-
-		display:block;
-		text-align:center;
-
-		& .main-point::before,
-		& .main-point::after {
-			content: "✦";
-			color:var(--color-bg-article);
-			font-size:var(--text-body-size);
-			vertical-align: middle;
-			}
-
-		outline: 0.12rem solid white;
-		outline-offset: -0.6rem;
-	}
-	*/
 	letter-spacing: 0.05em;
 
 	line-height:1;
