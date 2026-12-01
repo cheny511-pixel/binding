@@ -1,3 +1,46 @@
+/* =========================
+   01. Page Layout
+========================= */
+body{
+	display:grid;
+
+	/*define space and number of column*/
+	grid-template-columns: 1fr;
+
+	/*define seats for differnt blocks*/
+	grid-template-areas:
+	"header"
+	"main"
+	"footer"
+	;
+
+	@media (width>1000px) {
+		grid-template-columns: 2fr 3fr;
+		/* Keep the header and footer together */
+		grid-template-rows: min-content 1fr;
+		grid-template-areas:
+		"header main"
+		"footer main";
+
+		align-items: start;
+	}
+}
+
+header {
+	grid-area: header;
+}
+
+main{
+	grid-area: main;
+	margin-block-start: calc(var(--space-large) * 3);
+}
+
+footer{
+	grid-area: footer;
+}
+
+
+
 h1 .title-highlight {
 		font-family:"IM Fell Great Primer", serif;
 		font-size:var(--text-display-size);
