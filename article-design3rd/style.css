@@ -91,37 +91,43 @@ h1 {
 
 /*svg animation*/
 .scribble {
-    display: none;
+	display: none;
 
-    @media (width > 100px) {
-        display: block;
-        position: fixed;
+	z-index:2;
 
-        inset-block-end: 0;
-        inset-inline-start: 0;
+	@media (width > 100px) {
 
-        width: 35vw;
-        pointer-events: none;
-    }
+	display: block;
 
-    & path {
-        fill: none;
-        stroke: var(--color-text);
-        stroke-width: 4;
-        stroke-linecap: round;
-        stroke-linejoin: round;
+	inline-size: 45vw;
+	block-size: auto;
 
-        stroke-dasharray: 1;
+	& path {
+		fill: none;
+		stroke: var(--color-text);
+		stroke-width: 130;
+		stroke-linecap: round;
+		stroke-linejoin: round;
 
-        animation: draw 5s ease-in-out forwards;
-    }
+		stroke-dasharray: 1;
+		stroke-dashoffset: 1;
+
+		animation: draw 2s ease-in-out forwards;
+		}
+
+	position: fixed;
+	inset-inline-start: 0;
+	inset-block-end:0;
+
+	}
 }
+
 
 @keyframes draw {
 	from {
-        stroke-dashoffset: 1;
+		stroke-dashoffset: 1;
+		}
+	to {
+		 stroke-dashoffset: 0;
+		}
 	}
-    to {
-        stroke-dashoffset: 0;
-    }
-}
