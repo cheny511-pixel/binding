@@ -152,4 +152,24 @@ footer {
 	}
 }
 
+/*svg*/
+.scribble {
+	inline-size: 100%;
+	block-size: auto;
+
+	& path {
+		fill: none;
+		stroke: var(--color-bg-article);
+		stroke-width: 130;
+		stroke-linecap: round;
+		stroke-linejoin: round;
+	}
+
+	position: fixed;
+	inset-inline-start: 0;
+	inset-block-end:0;
+
+	z-index:-1;
+}
+
 
