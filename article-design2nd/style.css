@@ -58,6 +58,10 @@ h2 {
 	font-family: var(--font-quote);
 	font-size: var(--text-emphasis-size);
 	font-weight: 800;
+
+	@media (width>1000px) {
+		font-size: calc(var(--text-emphasis-size)*1.2);
+	}
 }
 
 .dek {
@@ -91,6 +95,11 @@ header{
 	}
 }
 
+aside {
+	font-family: var(--font-p) ;
+	font-size: var(--text-emphasis-size);
+}
+
 main{
 	@media (width>1000px){
 		grid-area: main;
@@ -116,6 +125,19 @@ footer {
 		margin-block-start: -20vw;
 		position: relative;
 		z-index: 1;
+
+		position: sticky;
+		inset-block-start:var(--space-large);
+
+		& nav {
+			margin-block-start: calc(var(--space-large)*2);
+			color:var(--color-bg-article);
+
+			& a{
+				border-color: var(--color-bg-article);
+				background-color: var(--color-text);
+			}
+		}
 	}
 }
 

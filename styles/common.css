@@ -115,7 +115,7 @@ p{
 
 	margin-block:var(--space-large);
 
-	color:rgb(55, 55, 55);
+	color:var(--color-text);
 }
 
 .deks{
