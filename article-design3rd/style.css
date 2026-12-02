@@ -1,15 +1,59 @@
-	.hero-image {
-		width: 100%;
-		aspect-ratio: 3 / 2;overflow: hidden;
+.hero-image {
+	width: 100%;
+	aspect-ratio: 3 / 2;overflow: hidden;
 
-			& img {
-				width: 100%;
-				height: 100%;
-				object-fit: cover;
-				filter: hue-rotate(270deg);
-			}
+		& img {
+			width: 100%;
+			height: 100%;
+			object-fit: cover;
+			filter: hue-rotate(270deg);
+		}
+
+		@media (width > 1000px) {
+			aspect-ratio: 10 / 5;
+			justify-self: stretch;
+
+			width: auto;
+			margin-inline-start: var(--inline-start-space);
+			margin-inline-end: var(--inline-end-space);
+
+			margin-block-start: calc(var(--space-large) * 4);
+			padding:var(--space-large);
+			border:var(--inline-start-space) solid var(--color-text);
+		}
 }
 
 .dek{
 	min-height:0;
+}
+
+/* =========================
+   01. Page Layout
+========================= */
+body{
+	display:grid;
+
+	/*define space and number of column*/
+	grid-template-columns: 1fr;
+
+	/*define seats for differnt blocks*/
+	grid-template-areas:
+	"header"
+	"figure"
+	"dl"
+	"main"
+	"footer"
+	;
+
+	@media (width>1000px) {
+		grid-template-columns: 2fr 3fr;
+		/* Keep the header and footer together */
+		grid-template-rows: auto auto 1fr;
+		grid-template-areas:
+		"header figure"
+		"dl main"
+		"footer main";
+
+		align-items: start;
+	}
 }
