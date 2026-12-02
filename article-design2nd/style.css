@@ -37,7 +37,7 @@ hgroup{
 
 			font-size: var(--text-emphasis-size);
 
-			padding-inline:var(--space-large);
+			padding-inline-end:var(--space-large);
 			margin:var(--space-large);
 
 			& dd{
@@ -119,6 +119,13 @@ main{
 }
 
 footer {
+
+	& p {
+		text-align: start;
+		text-wrap:balance;
+		line-height: 1.2;
+	}
+
 	@media (width > 1000px) {
 		grid-area: footer;
 
@@ -128,6 +135,8 @@ footer {
 
 		position: sticky;
 		inset-block-start:var(--space-large);
+
+		margin-inline-start: var(--space-large);
 
 		& nav {
 			margin-block-start: calc(var(--space-large)*2);
