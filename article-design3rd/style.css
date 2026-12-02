@@ -48,12 +48,38 @@ body{
 	@media (width>1000px) {
 		grid-template-columns: 2fr 3fr;
 		/* Keep the header and footer together */
-		grid-template-rows: auto auto 1fr;
+		grid-template-rows: auto min-content 1fr;
 		grid-template-areas:
 		"header figure"
 		"dl main"
 		"footer main";
 
 		align-items: start;
+	}
+}
+
+header {
+	grid-area: header;
+}
+
+.hero-image {
+	grid-area: figure;
+}
+
+dl {
+	grid-area: dl;
+}
+
+main {
+	grid-area: main;
+}
+
+footer {
+	grid-area: footer;
+}
+
+h1{
+	@media (width>1000px){
+		font-size: calc(var(--text-display-size)*2.5);
 	}
 }
