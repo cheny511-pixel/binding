@@ -112,7 +112,7 @@ h1 {
 		stroke-dasharray: 1;
 		stroke-dashoffset: 1;
 
-		animation: draw 2s ease-in-out forwards;
+		animation: draw 1.5s ease-in-out forwards;
 		}
 
 	position: fixed;
