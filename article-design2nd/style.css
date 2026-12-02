@@ -11,7 +11,7 @@
 	}
 
 hgroup{
-	@media (width>1000px){
+	@media (width>750px){
 		display: grid;
 		grid-template-columns: 1fr;
 
@@ -49,7 +49,7 @@ hgroup{
 
 
 h1 {
-	@media (width>1000px){
+	@media (width>750px){
 		font-size: calc(var(--text-display-size)*2);
 	}
 }
@@ -59,7 +59,7 @@ h2 {
 	font-size: var(--text-emphasis-size);
 	font-weight: 800;
 
-	@media (width>1000px) {
+	@media (width>750px) {
 		font-size: calc(var(--text-emphasis-size)*1.2);
 	}
 }
@@ -67,7 +67,7 @@ h2 {
 .dek {
 	min-height:0;
 
-	@media (width>1000px){
+	@media (width>750px){
 		font-size: calc(var(--text-emphasis-size)*2);
 
 		max-inline-size: 50%;
@@ -78,7 +78,7 @@ h2 {
 }
 
 body{
-	@media (width>1000px){
+	@media (width>750px){
 		display:grid;
 		grid-template-columns:1fr 3fr;
 		grid-template-areas:
@@ -90,7 +90,7 @@ body{
 }
 
 header{
-	@media (width > 1000px) {
+	@media (width > 750px) {
 		grid-area: header;
 	}
 }
@@ -101,10 +101,10 @@ aside {
 }
 
 main{
-	@media (width>1000px){
+	@media (width>750px){
 		grid-area: main;
 
-		margin-block-start: calc(var(--space-large)*(-25));
+		margin-block-start: -55vw;
 		position: relative;
 		z-index: 1;
 
@@ -126,7 +126,7 @@ footer {
 		line-height: 1.2;
 	}
 
-	@media (width > 1000px) {
+	@media (width > 750px) {
 		grid-area: footer;
 
 		margin-block-start: -20vw;
