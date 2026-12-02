@@ -155,3 +155,16 @@ dl{
 		font-size:clamp(1rem,4vw,calc(var(--text-display-size)*0.5));
 	}
 }
+
+.scribble {
+	inline-size: 100%;
+	block-size: auto;
+
+	& path {
+		fill: none;
+		stroke: var(--color-text);
+		stroke-width: 100;
+		stroke-linecap: round;
+		stroke-linejoin: round;
+	}
+}
