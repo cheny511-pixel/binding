@@ -163,7 +163,7 @@ dl{
 	& path {
 		fill: none;
 		stroke: var(--color-bg-article);
-		stroke-width: 100;
+		stroke-width: 130;
 		stroke-linecap: round;
 		stroke-linejoin: round;
 	}
