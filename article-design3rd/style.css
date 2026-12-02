@@ -9,7 +9,7 @@
 			filter: hue-rotate(270deg);
 		}
 
-		@media (width > 1000px) {
+		@media (width > 750px) {
 			aspect-ratio: 10 / 5;
 			justify-self: stretch;
 
@@ -45,7 +45,7 @@ body{
 	"footer"
 	;
 
-	@media (width>1000px) {
+	@media (width>750px) {
 		grid-template-columns: 2fr 3fr;
 		/* Keep the header and footer together */
 		grid-template-rows: auto min-content 1fr;
@@ -79,16 +79,21 @@ footer {
 }
 
 h1 {
-	@media (width > 1000px) {
+	@media (width > 750px) {
 		font-size: clamp(3rem, 6vw, 8rem);
 	}
 }
+
+
+
+
+
 
 /*svg animation*/
 .scribble {
     display: none;
 
-    @media (width > 1000px) {
+    @media (width > 100px) {
         display: block;
         position: fixed;
 
