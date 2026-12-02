@@ -142,6 +142,8 @@ footer {
 			margin-block-start: calc(var(--space-large)*2);
 			color:var(--color-bg-article);
 
+			font-size: clamp(0.5rem, 2vh, var(--text-emphasis-size));
+
 			& a{
 				border-color: var(--color-bg-article);
 				background-color: var(--color-text);
