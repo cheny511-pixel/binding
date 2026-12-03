@@ -1,6 +1,6 @@
 /*svg animation*/
 .scribble {
-	inline-size: 100%;
+	inline-size: 80%;
 	block-size: auto;
 
 	& path {
@@ -13,17 +13,18 @@
 		stroke-dasharray: 1;
 		stroke-dashoffset: 1;
 
-		animation: draw 1s ease-in-out infinite;
+		animation: draw 3s ease-in-out forwards;
 		}
 
 	position: fixed;
-	inset-inline-start: 0;
-	inset-block-end: 0;
+	inset-inline-start:auto;
+	inset-inline-end: 0;
+	inset-block-end: -5rem;
 
 	z-index:1;
 	pointer-events: none;
 
-	@media (width>600px){
+	@media (width>594px){
 		inset-inline-start:auto;
 		inset-inline-end: 0;
 		inset-block-end: -10rem;
@@ -72,10 +73,8 @@ h2, h3 {
 
 h3 {
 	margin-block-start: var(--space-large);
-}
+	margin-block-end: var(--text-body-size);
 
-p{
-	line-height:1.5;
 }
 
 nav {
@@ -85,6 +84,10 @@ nav {
 	width: 100%;
 
 	inset-block-start:calc(var(--space-large)*2);
+}
+
+p {
+	max-inline-size: 65ch;;
 }
 
 .home_page_list {
