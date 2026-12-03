@@ -257,7 +257,13 @@ a:hover {
 	}
 }
 
+a:focus-visible {
+	outline: 0.2rem dashed var(--color-text);
+}
+
 body::selection {
 	color:var(--color-bg-article);
 	background-color: var(--color-text);
 }
+
+
