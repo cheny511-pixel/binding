@@ -16,20 +16,22 @@ I selected three articles that challenge existing assumptions about design from 
 ## Selected Articles
 
 **01 — We Need Graphic Design Histories That Look Beyond the Profession**<br>
-*Aggie Toppins, 2021*
+*Aggie Toppins, 2021*<br>
 Who gets to design?
 
 **02 — Let's Teach a History of Ideas, Not the History of Individuals**<br>
-*Juliette Cezzar, 2019*
+*Juliette Cezzar, 2019*<br>
 Who and what shape design?
 
 **03 — Cult of the Ugly**<br>
-*Steven Heller, 1993*
+*Steven Heller, 1993*<br>
 What makes design good?
 
 ## Visual Language
 
 I developed a shared visual language using fluorescent yellow-green, black and white, expressive typography, overlapping lines, and recurring eye imagery.
+
+The eye motif emerged from an interesting coincidence: the first two articles were published in AIGA's *Eye on Design*, while the third appeared in *Eye* magazine. I used this shared reference as a visual thread connecting the three articles, while also exploring the idea of seeing design from different perspectives.
 
 Rather than applying an identical layout to each article, I explored how the same visual elements could communicate different meanings through changes in scale, positioning, hierarchy, and layering.
 
@@ -61,8 +63,13 @@ Visual consistency does not necessarily require identical compositions. The same
 
 Rather than simply illustrating the ideas in these articles, I wanted to use design itself as a way to respond to and question them.
 
+## Image Credit
+
+Eye photograph by Anastasiya Badun.<br>
+[Original photograph on Unsplash](https://unsplash.com/photos/2wDxCCw83HM)
+
 ---
 
-**Typography & Interaction**
-Parsons School of Design
+**Typography & Interaction**<br>
+Parsons School of Design<br>
 Fall 2026
