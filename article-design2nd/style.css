@@ -165,4 +165,9 @@ footer {
 	z-index:-1;
 }
 
+.original:hover {
+	color: var(--color-text);
+	background-color:var(--color-bg-article);
+}
+
 
