@@ -149,36 +149,35 @@ footer{
 }
 
 /*svg animation*/
-.scribble {
-	inline-size: 100%;
-	block-size: auto;
-
-	& path {
-		fill: none;
-		stroke: var(--color-bg-article);
-		stroke-width: 130;
-		stroke-linecap: round;
-		stroke-linejoin: round;
-
-		stroke-dasharray: 1;
-		stroke-dashoffset: 1;
-
-		animation: draw 1s ease-in-out infinite;
-		}
+.scribble-container {
+	z-index:-1;
+	inline-size: 100vw;
+	block-size: 100vh;
 
 	position: fixed;
-	inset-inline-start: 0;
-	inset-block-end: 0;
+	inset: 0;
 
-	z-index:-1;
+	translate: 0 -30vh;
+	scale: 2;
+
+}
+
+.scribble {
+	stroke-dasharray: 100 100;
+	stroke-dashoffset: 50;
+
+	stroke-width:150;
+
+	stroke:var(--color-bg-article);
+
+	fill: none;
+
+	animation-name: draw;
+	animation-duration: 2s;
+	animation-iteration-count: infinite;
 }
 
 @keyframes draw {
-	from {
-		stroke-dashoffset: 1;
-		}
-	to {
-		 stroke-dashoffset: 0;
-		}
-	}
-
+	from {stroke-dashoffset: 100;}
+	to {stroke-dashoffset: 0;}
+}
