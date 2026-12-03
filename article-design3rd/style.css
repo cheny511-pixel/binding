@@ -72,9 +72,14 @@ main {
 	grid-area: main;
 }
 
+p{
+	font-size: clamp(var(--text-body-size),2vw,calc(var(--text-body-size)*1.2));
+}
+
 footer {
 	grid-area: footer;
-}
+	}
+
 
 /*svg animation*/
 .scribble {
@@ -118,3 +123,12 @@ footer {
 		 stroke-dashoffset: 0;
 		}
 	}
+
+.full_article {
+	@media (width>750px) {
+		display: flex;
+		justify-content: flex-end;
+
+		inline-size:fit-content;
+	}
+}
