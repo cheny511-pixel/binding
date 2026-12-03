@@ -53,16 +53,6 @@ hgroup{
 	}
 }
 
-h2 {
-	font-family: var(--font-quote);
-	font-size: var(--text-emphasis-size);
-	font-weight: 800;
-
-	@media (width>750px) {
-		font-size: calc(var(--text-emphasis-size)*1.2);
-	}
-}
-
 .dek {
 	min-height:0;
 
@@ -73,6 +63,16 @@ h2 {
 		text-wrap: balance;
 
 		border-inline-start: var(--space-large) solid var(--color-bg-article);
+	}
+}
+
+h2 {
+	font-family: var(--font-quote);
+	font-size: var(--text-emphasis-size);
+	font-weight: 800;
+
+	@media (width>750px) {
+		font-size: calc(var(--text-emphasis-size)*1.2);
 	}
 }
 

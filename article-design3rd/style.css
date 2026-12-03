@@ -3,6 +3,9 @@ Article 3
 ========================= */
 
 .hero-image {
+
+	grid-area: figure;
+
 	width: 100%;
 	aspect-ratio: 3 / 2;
 	overflow: hidden;
@@ -28,13 +31,24 @@ Article 3
 		}
 }
 
+header {
+	grid-area: header;
+}
+
+h1 {
+	@media (width > 750px) {
+		font-size: clamp(3rem, 6vw, 8rem);
+	}
+}
+
 .dek{
 	min-height:0;
 }
 
-/* =========================
-Article 3. Page Layout
-========================= */
+dl {
+	grid-area: dl;
+}
+
 body{
 	display:grid;
 
@@ -63,30 +77,12 @@ body{
 	}
 }
 
-header {
-	grid-area: header;
-}
-
-.hero-image {
-	grid-area: figure;
-}
-
-dl {
-	grid-area: dl;
-}
-
 main {
 	grid-area: main;
 }
 
 footer {
 	grid-area: footer;
-}
-
-h1 {
-	@media (width > 750px) {
-		font-size: clamp(3rem, 6vw, 8rem);
-	}
 }
 
 /*svg animation*/
