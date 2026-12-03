@@ -171,12 +171,12 @@ dl{
 		stroke-dasharray: 1;
 		stroke-dashoffset: 1;
 
-		animation: draw 2s ease-in-out forwards;
+		animation: draw 1s ease-in-out infinite;
 		}
 
 	position: fixed;
 	inset-inline-start: 0;
-	inset-block-end:0;
+	inset-block-end: 0;
 
 	z-index:-1;
 }
