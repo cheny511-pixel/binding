@@ -1,3 +1,7 @@
+/* =========================
+Article 3
+========================= */
+
 .hero-image {
 	width: 100%;
 	aspect-ratio: 3 / 2;overflow: hidden;
@@ -28,7 +32,7 @@
 }
 
 /* =========================
-   01. Page Layout
+Article 3. Page Layout
 ========================= */
 body{
 	display:grid;
