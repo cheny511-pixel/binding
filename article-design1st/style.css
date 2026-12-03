@@ -3,17 +3,11 @@
 ========================= */
 
 .hero-image {
-	aspect-ratio: 3 / 2;
-	overflow: hidden;
-
 	margin-inline-start:var(--inline-start-space);
 	margin-inline-end: var(--inline-end-space);
 
 		& img {
 			display: block;
-			width: 100%;
-			height: 100%;
-			object-fit: cover;
 			filter: hue-rotate(90deg);
 		}
 
