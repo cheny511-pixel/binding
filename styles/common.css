@@ -247,3 +247,12 @@ footer{
 		font-size: var(--text-body-size);
 		margin-inline-start:var(--inline-start-space);
 	}
+
+a:hover {
+	color:var(--color-bg-article);
+	background-color: var(--color-text);
+
+	& em {
+		color: inherit;
+	}
+}
