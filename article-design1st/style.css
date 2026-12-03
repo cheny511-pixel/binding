@@ -27,30 +27,6 @@
 	}
 }
 
-body{
-	display:grid;
-
-	/*define space and number of column*/
-	grid-template-columns: 1fr;
-
-	/*define seats for differnt blocks*/
-	grid-template-areas:
-	"header"
-	"main"
-	"footer";
-
-	@media (width>750px) {
-		grid-template-columns: 2fr 3fr;
-		/* Keep the header and footer together */
-		grid-template-rows: min-content 1fr;
-		grid-template-areas:
-		"header main"
-		"footer main";
-
-		align-items: start;
-	}
-}
-
 header {
 	grid-area: header;
 	min-width: 30vw;
@@ -70,44 +46,6 @@ header {
 		}
 	}
 }
-
-main{
-	grid-area: main;
-	margin-block-start: calc(var(--space-large)*2);
-}
-
-#share_link {
-	& ul {
-		@media (width>750px) {
-			display: flex;
-			flex-direction:row;
-			flex-wrap: wrap;
-			}
-		}
-	}
-
-footer{
-	grid-area: footer;
-
-	@media (width > 750px) {
-		margin-inline-end: calc(var(--inline-start-space) * 6);
-
-		position:sticky;
-		inset-block-start: var(--space-large);
-
-		& p {
-			line-height: 1.7;
-			padding-block:var(--space-large);
-		}
-	}
-}
-
-p{
-	@media (width>750px) {
-		font-size: calc(var(--text-body-size)*1.2);
-	}
-}
-
 
 h1 .title-highlight {
 		font-family:"IM Fell Great Primer", serif;
@@ -153,6 +91,67 @@ h1 .title-highlight {
 dl{
 	@media (width>750px){
 		font-size:clamp(1rem,4vw,calc(var(--text-display-size)*0.5));
+	}
+}
+
+body{
+	display:grid;
+
+	/*define space and number of column*/
+	grid-template-columns: 1fr;
+
+	/*define seats for differnt blocks*/
+	grid-template-areas:
+	"header"
+	"main"
+	"footer";
+
+	@media (width>750px) {
+		grid-template-columns: 2fr 3fr;
+		/* Keep the header and footer together */
+		grid-template-rows: min-content 1fr;
+		grid-template-areas:
+		"header main"
+		"footer main";
+
+		align-items: start;
+	}
+}
+
+main{
+	grid-area: main;
+	margin-block-start: calc(var(--space-large)*2);
+}
+
+#share_link {
+	& ul {
+		@media (width>750px) {
+			display: flex;
+			flex-direction:row;
+			flex-wrap: wrap;
+			}
+		}
+	}
+
+p{
+	@media (width>750px) {
+		font-size: calc(var(--text-body-size)*1.2);
+	}
+}
+
+footer{
+	grid-area: footer;
+
+	@media (width > 750px) {
+		margin-inline-end: calc(var(--inline-start-space) * 6);
+
+		position:sticky;
+		inset-block-start: var(--space-large);
+
+		& p {
+			line-height: 1.7;
+			padding-block:var(--space-large);
+		}
 	}
 }
 
