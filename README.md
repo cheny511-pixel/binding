@@ -16,6 +16,7 @@ I selected three articles that challenge existing assumptions about design from 
 ## Selected Articles
 
 **01 — We Need Graphic Design Histories That Look Beyond the Profession**
+
 *Aggie Toppins, 2021*
 Who gets to design?
 
