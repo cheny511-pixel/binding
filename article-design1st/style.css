@@ -41,6 +41,7 @@ header {
 		& .hero-image {
 			margin-inline-start: var(--inline-start-space);
 			margin-inline-end: calc(var(--inline-start-space) * 6);
+			/*let the content decide the width*/
 			width: auto;
 		}
 	}
