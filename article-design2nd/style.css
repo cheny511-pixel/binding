@@ -4,7 +4,8 @@
 
 .hero-image {
 	width: 100%;
-	aspect-ratio: 3 / 2;overflow: hidden;
+	aspect-ratio: 3 / 2;
+	overflow: hidden;
 
 		& img {
 			width: 100%;
@@ -21,6 +22,7 @@ hgroup{
 
 		& h1{
 			grid-area: 1/1;
+			font-size: calc(var(--text-display-size)*2);
 		}
 
 		& .dek{
@@ -48,13 +50,6 @@ hgroup{
 				margin-block-end:0;
 			}
 		}
-	}
-}
-
-
-h1 {
-	@media (width>750px){
-		font-size: calc(var(--text-display-size)*2);
 	}
 }
 

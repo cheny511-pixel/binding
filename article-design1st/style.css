@@ -1,6 +1,32 @@
 /* =========================
    Article 1. Page Layout
 ========================= */
+
+.hero-image {
+	aspect-ratio: 3 / 2;
+	overflow: hidden;
+
+	margin-inline-start:var(--inline-start-space);
+	margin-inline-end: var(--inline-end-space);
+
+		& img {
+			display: block;
+			width: 100%;
+			height: 100%;
+			object-fit: cover;
+			filter: hue-rotate(90deg);
+		}
+
+	@media(width>750px) {
+		aspect-ratio: auto;
+		width: calc(100% - var(--inline-start-space)*7);
+
+		& img {
+			height:auto;
+		}
+	}
+}
+
 body{
 	display:grid;
 
@@ -11,8 +37,7 @@ body{
 	grid-template-areas:
 	"header"
 	"main"
-	"footer"
-	;
+	"footer";
 
 	@media (width>750px) {
 		grid-template-columns: 2fr 3fr;
@@ -110,31 +135,6 @@ h1 .title-highlight {
 		font-size: clamp(2rem, 5.5vw, calc(var(--text-display-size) * 1.6));
 	}
 }
-
-	.hero-image {
-		aspect-ratio: 3 / 2;
-		overflow: hidden;
-
-		margin-inline-start:var(--inline-start-space);
-		margin-inline-end: var(--inline-end-space);
-
-			& img {
-				display: block;
-				width: 100%;
-				height: 100%;
-				object-fit: cover;
-				filter: hue-rotate(90deg);
-			}
-
-		@media(width>750px) {
-			aspect-ratio: auto;
-			width: calc(100% - var(--inline-start-space)*7);
-
-			& img {
-				height:auto;
-			}
-		}
-	}
 
 .dek {
 	min-height:0;
