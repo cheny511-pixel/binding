@@ -57,8 +57,14 @@
 	}
 }
 
+main {
+	position: sticky;
+	inset-block-start: calc(var(--space-large) * 1);
+}
+
 h1 {
 	font-size: clamp(var(--text-display-size), 15vw, calc(var(--text-display-size)*2.5));
+	margin-block-start:var(--space-large);
 }
 
 
@@ -82,16 +88,13 @@ h3 {
 }
 
 nav {
-	position:fixed;
-	top: 0;
-	left: 0;
-	width: 100%;
-
-	inset-block-start:calc(var(--space-large)*2);
+	position: static;
+	margin-block-start: calc(var(--space-large) * 2);
 }
 
 p {
 	max-inline-size: 65ch;;
+	font-size: clamp(var(--text-body-size), 2vw, var(--text-emphasis-size));
 }
 
 .home_page_list {
