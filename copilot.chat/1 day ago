@@ -1,0 +1,20 @@
+
+how can I setup focus?
+
+1:00 PM
+Instructions are understood. Add a :focus-visible rule inside .home_page_list, alongside your link styles. It shows a focus indicator when someone navigates to a link with the keyboard:
+
+
+Test it by pressing Tab until a link is focused. Choose an outline color that stands out against the background.
+
+1:01 PM
+6s
+•
+Copilot Fusion (gpt-6-luna) • 0.1 credits
+I want to set it with hover in common css
+
+1:02 PM
+Instructions are understood. To apply the hover style to all links, put a top-level a:hover rule in common.css, separate from body::selection:
+
+
+Keep body::selection for styling highlighted text. Add a:focus-visible in common.css as well if you want keyboard focus styling on links site-wide.

@@ -1,0 +1,29 @@
+
+Instructions are understood. That size only applies when the viewport is wider than 1000 CSS pixels. Try the standard spacing in the media query:
+
+
+If it still looks unchanged, inspect .dek in DevTools → Computed → font-size. It will show whether the media query is active and which rule wins. Your p rule also sets a size at that breakpoint, but .dek is the more specific selector and should override it. See the course’s responsive topic.
+
+2 days
+12/1/2026, 2:47 PM • 38s
+•
+Copilot Fusion (gpt-6-luna) • 1.3 credits
+how to set up sticky note
+
+2 days
+12/1/2026, 10:41 PM
+https://typography-interaction-2627.github.io/topic/box-model/
+sticky is a position value, not a display value. Add a block offset to say where it sticks:
+
+
+Sticky positioning works only within the element’s containing block, so if you’re applying it to something inside header, it may stop sticking when the header ends. See MDN’s position reference.
+
+2 days
+12/1/2026, 10:43 PM • 2m 4s
+•
+Copilot Fusion (gpt-6-luna) • 1.1 credits
+display:sticky;
+
+2 days
+12/1/2026, 10:44 PM
+display: sticky; isn’t valid CSS. Use position: sticky; instead, and add an offset such as inset-block-start: 1rem; to define where it sticks.

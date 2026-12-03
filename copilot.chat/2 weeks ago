@@ -1,0 +1,34 @@
+
+Instructions are understood. You can absolutely use relative units; I’ll tie the alternatives to how styles/common.css is structured.
+
+Yes—border thickness can use relative units, but px is often appropriate because borders are visually crisp.
+
+
+Here, 0.125rem is usually 2px when the root font size is 16px.
+
+If you want a border that adjusts within limits:
+
+
+However, at minimum the border will be 1px, and its thickness will rarely need to grow.
+
+You can also use logical properties:
+
+
+This adds borders to the inline sides—left and right in English.
+
+1 week
+11/24/2026, 12:27 AM • 13s
+•
+Copilot Fusion (mai-code-2-flash) • 0.1 credits
+can the clamp figure being set as variables?
+
+1 week
+11/24/2026, 12:29 AM
+Instructions are understood. Custom properties work well here; the key is that clamp() can be stored directly as the border value.Yes. In :root, define a custom property for the responsive border width:
+
+
+Then use it:
+
+
+In styles/common.css, this is a nice fit alongside the existing custom font and color properties.
+
