@@ -16,12 +16,15 @@ I selected three articles that challenge existing assumptions about design from 
 ## Selected Articles
 
 **01 — We Need Graphic Design Histories That Look Beyond the Profession**
+*Aggie Toppins, 2021*
 Who gets to design?
 
 **02 — Let's Teach a History of Ideas, Not the History of Individuals**
+*Juliette Cezzar, 2019*
 Who and what shape design?
 
 **03 — Cult of the Ugly**
+*Steven Heller, 1993*
 What makes design good?
 
 ## Visual Language
