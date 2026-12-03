@@ -130,5 +130,7 @@ footer {
 		justify-content: flex-end;
 
 		inline-size:fit-content;
+		/*giving more space for the right side*/
+		margin-inline-start: auto;
 	}
 }
