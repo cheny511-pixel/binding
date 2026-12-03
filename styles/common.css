@@ -256,3 +256,8 @@ a:hover {
 		color: inherit;
 	}
 }
+
+body::selection {
+	color:var(--color-bg-article);
+	background-color: var(--color-text);
+}
