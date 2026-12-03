@@ -2,6 +2,11 @@
    Article 1. Page Layout
 ========================= */
 
+/* AI-assisted learning:
+	SVG animation, positioning, and debugging.
+	ChatGPT conversation: https://chatgpt.com/share/6b11c892-55d8-83e9-ac1a-e5787b4a7813
+*/
+
 .hero-image {
 	margin-inline-start:var(--inline-start-space);
 	margin-inline-end: var(--inline-end-space);
