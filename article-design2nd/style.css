@@ -49,7 +49,6 @@ hgroup{
 }
 
 .dek {
-	min-height:0;
 
 	@media (width>750px){
 		font-size: calc(var(--text-emphasis-size)*2);

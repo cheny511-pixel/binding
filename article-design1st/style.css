@@ -69,7 +69,6 @@ h1 .title-highlight {
 }
 
 .dek {
-	min-height:0;
 
 	@media(width>750px) {
 

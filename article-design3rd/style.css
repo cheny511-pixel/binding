@@ -36,10 +36,6 @@ h1 {
 	}
 }
 
-.dek{
-	min-height:0;
-}
-
 dl {
 	grid-area: dl;
 }
